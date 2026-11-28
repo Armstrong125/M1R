@@ -7,4 +7,4 @@ In this project, I explored the connection between the Markov Equation $x^{2}+y^
 
 To establish the main correspondence theorem, I used ideas from number theory, combinatorics, algebra, geometric group theory, hyperbolic geometry and topology. I built up the argument step by step, culminating in a table bringing together all correspondences encountered between these areas. 
 
-
+You can find my poster [here](M1R_Poster.pdf)
