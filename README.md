@@ -1,7 +1,7 @@
 # M1R
 ## Overview
 
-This is the repository of my First-year individual research project (M1R) at Imperial College London. This project is supervised by **Prof. Simon Donaldson**, and the topic is: ** Hyperbolic Geometry Behind the Markov Equation **. 
+This is the repository of my First-year individual research project (M1R) at Imperial College London. This project is supervised by **Prof. Simon Donaldson**, and the topic is: **Hyperbolic Geometry Behind the Markov Equation**. 
 
 In this project, I explored the connection between the Markov Equation $x^{2}+y^{2}+z^{2}=xyz$, a Diophantine equation, and certain geodesics on a hyperbolic once-punctured torus.
 
