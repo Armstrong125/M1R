@@ -1,4 +1,5 @@
 # M1R
+This repository contains materials from my First-Year Individual Research Project (M1R), undertaken at Imperial College London from May to June 2026 under the supervision of Prof. Simon Donaldson.
 ## Overview
 Within the assigned theme of *The Hyperbolic Plane*, I independently chose **Hyperbolic Geometry Behind the Markov Equation** as my project topic. I explored the correspondence between positive integer solutions of the Markov equation and certain geodesic length triples on a particular hyperbolic once-punctured torus.
 
