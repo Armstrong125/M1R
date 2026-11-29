@@ -1,10 +1,7 @@
 # M1R
 ## Overview
+Within the assigned theme of *The Hyperbolic Plane*, I independently chose **Hyperbolic Geometry Behind the Markov Equation** as my project topic. I explored the correspondence between positive integer solutions of the Markov equation and certain geodesic length triples on a particular hyperbolic once-punctured torus.
 
-This is the repository of my First-year individual research project (M1R) at Imperial College London. This project is supervised by **Prof. Simon Donaldson**, and the topic is: **Hyperbolic Geometry Behind the Markov Equation**. 
-
-In this project, I explored the connection between the Markov Equation $x^{2}+y^{2}+z^{2}=xyz$, a Diophantine equation, and certain geodesics on a hyperbolic once-punctured torus.
-
-To establish the main correspondence theorem, I used ideas from number theory, combinatorics, algebra, geometric group theory, hyperbolic geometry and topology. I built up the argument step by step, culminating in a table bringing together all correspondences encountered between these areas. 
+To prove the final correspondence theorem, I used ideas from number theory, combinatorics, algebra, geometric group theory, hyperbolic geometry and  topology. The main tools connecting these areas were Fricke's trace identity, group action on the hyperbolic plane, trace-length formula and the construction of a quotient surface. I summarised the resulting correspondences between these areas at the end of the poster. 
 
 You can find my poster [here](M1R_Poster.pdf)
